@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "ae2-backpack-fix",
+  "version": "${version}",
+  "name": "AE2-Backpack-Fix",
+  "description": "This mod is fix connect import bus from AE2 and BackPacks from SophisticatedBackPacks",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/ae2-backpack-fix/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "Fixes.ae2BackpackFix.client.Ae2BackpackFixDataGenerator"
+    ],
+    "client": [
+      "Fixes.ae2BackpackFix.client.Ae2BackpackFixClient"
+    ],
+    "main": [
+      "Fixes.ae2BackpackFix.Ae2BackpackFix"
+    ]
+  },
+  "mixins": [
+    "ae2-backpack-fix.mixins.json",
+    {
+      "config": "ae2-backpack-fix.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
